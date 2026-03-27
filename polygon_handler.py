@@ -1,0 +1,3 @@
+# Polygon handler functionalities
+
+# Code to handle interactions with Polygon goes here...

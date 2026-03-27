@@ -1,10 +1,3 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
+# Git ignore file
 
-# IDE
-.vscode/
-.idea/
-*.sublime-workspace
-*.sublime-project
+# Files to ignore in the repository goes here...

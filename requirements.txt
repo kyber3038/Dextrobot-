@@ -1,0 +1,3 @@
+# Requirements for the Dextro bot
+
+# List of dependencies goes here...

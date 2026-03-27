@@ -1,0 +1,3 @@
+# Polymarket trader functionality
+
+# Code for trading on Polymarket goes here...
